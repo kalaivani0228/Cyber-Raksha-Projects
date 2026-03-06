@@ -1,0 +1,9 @@
+{
+  "name": "CyberShield Women Safety",
+  "description": "A comprehensive cyber safety platform for women featuring phishing detection, fake profile checking, and emergency emergency support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
